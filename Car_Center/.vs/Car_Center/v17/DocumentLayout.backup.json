@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\GroupTask\\Car_Center\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9938CB2-E9F4-4C64-8214-1921801BBFA6}|Car_Center_App\\Car_Center_App.csproj|c:\\users\\student\\desktop\\grouptask\\car_center\\car_center_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9938CB2-E9F4-4C64-8214-1921801BBFA6}|Car_Center_App\\Car_Center_App.csproj|solutionrelative:car_center_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\GroupTask\\Car_Center\\Car_Center_App\\Program.cs",
+              "RelativeDocumentMoniker": "Car_Center_App\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\GroupTask\\Car_Center\\Car_Center_App\\Program.cs",
+              "RelativeToolTip": "Car_Center_App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:29:14.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
