@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Car_Center_App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cdb8db43ad3606a3ecc980a142eda75927d44b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Car_Center_App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Car_Center_App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
